@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Student Profile</h2>
+
+<div class="container">
+
+    <!-- FORM SECTION -->
+    <form class="form-box">
+
+        <label>Roll No</label>
+        <input type="text" required>
+
+        <label>Name</label>
+        <input type="text" required>
+
+        <label>Branch</label>
+        <div class="radio-group">
+            <label><input type="radio" name="branch" required> CSE</label>
+            <label><input type="radio" name="branch"> CS-IT</label>
+            <label><input type="radio" name="branch"> ECE</label>
+        </div>
+
+        <label>Year</label>
+        <select required>
+            <option value="">Select</option>
+            <option>Y22</option>
+            <option>Y23</option>
+            <option>Y24</option>
+            <option>Y25</option>
+        </select>
+
+        <label>Section</label>
+        <select required>
+            <option value="">Select</option>
+            <option>A1</option>
+            <option>A2</option>
+            <option>A3</option>
+            <option>A4</option>
+        </select>
+
+        <label>Date of Birth</label>
+        <input type="date" required>
+
+        <label>Contact</label>
+        <input type="tel" placeholder="10-digit number" required>
+
+        <label>Email</label>
+        <input type="email" required>
+
+        <label>Address</label>
+        <textarea rows="3"></textarea>
+
+        <div class="buttons">
+            <button type="submit">Submit</button>
+            <button type="reset">Cancel</button>
+        </div>
+
+    </form>
+
+    <!-- PHOTO SECTION -->
+    <div class="photo-box">
+        <img src="photo.jpg" alt="Student Photo">
+        <p>Student Photo</p>
+    </div>
+
+</div>
+
+</body>
+</html>
